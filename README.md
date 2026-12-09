@@ -1,8 +1,9 @@
-<h1 align="center">Hi, I'm Sophie Ganopolska</h1>
+## Focusing on full-stack development and machine learning.
+---
+Frontend: React,TS, JS
 
-<p align="center">
-  Full-stack development and machine learning.
-</p>
+---
+Backend: Java, Python, Node.js
 
 ---
 
