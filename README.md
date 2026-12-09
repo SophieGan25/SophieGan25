@@ -26,7 +26,7 @@ A real-estate web app for Switzerland, Germany and Austria. Its core is a map th
 
 `Java 25` `Spring Boot` `Next.js` `React` `TypeScript` `PostgreSQL + PostGIS` `Keycloak` `MapLibre`
 
-### 🌡️ [HeatMap-Predict](https://github.com/GjergjBrestovci/HeatMap-Predict)
+### 🌡️ [HeatMap-Predict](https://github.com/GjergjBrestovci/HeatMap-Predict) · [Live map](https://gjergjbrestovci.github.io/HeatMap-Predict/)
 
 A study of the urban heat island effect in Vienna, built with [@GjergjBrestovci](https://github.com/GjergjBrestovci). It compares satellite heat maps and ground temperatures for parks of different sizes against sealed areas such as roads and railway corridors. It also separates climate change from urban growth in historical data. An ML model predicts how temperatures change when a neighbourhood changes, for example when a car park becomes a park.
 
