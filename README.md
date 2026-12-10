@@ -1,4 +1,4 @@
-##Hi, I'm Sophie!
+## Hi, I'm Sophie!
 ### Focusing on full-stack development and machine learning.
 
 <table>
