@@ -1,4 +1,5 @@
-## Focusing on full-stack development and machine learning.
+##Hi, I'm Sophie!
+### Focusing on full-stack development and machine learning.
 
 <table>
   <tr><td><b>Frontend</b></td><td>
